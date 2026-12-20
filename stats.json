@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-19T07:38:50Z",
+  "updated": "2026-12-20T07:48:01Z",
   "asset": "NumWorks-*.zip",
   "days": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "latest2": [
     {
       "tag": "2.0.18",
       "date": "24/11/26",
-      "downloads_total": 31,
+      "downloads_total": 32,
       "downloads_per_day_last7": [
-        0,
         0,
         1,
         2,
         0,
         1,
-        0
+        0,
+        1
       ]
     },
     {
@@ -40,5 +40,5 @@
       ]
     }
   ],
-  "downloads_total_latest": 31
+  "downloads_total_latest": 32
 }
